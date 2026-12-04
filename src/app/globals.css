@@ -225,6 +225,24 @@ button:focus-visible, select:focus-visible, a:focus-visible, input:focus-visible
 .help-dialog li span { color: #87928c; font-size: 10px; margin-top: 3px; }
 .modal-done { width: 100%; margin-top: 4px; }
 
+.login-shell { min-height: 100vh; display: grid; place-items: center; padding: 28px 18px; }
+.login-card { width: min(420px, 100%); background: white; border: 1px solid #e6ede8; border-radius: 16px; padding: 34px 36px 25px; box-shadow: 0 16px 55px rgba(34, 57, 48, .09); }
+.login-brand { margin-bottom: 30px; }
+.login-brand strong { font-size: 12px; }
+.login-brand small { font-size: 8px; }
+.login-lock { display: grid; place-items: center; width: 50px; height: 50px; margin: 0 auto 13px; border-radius: 15px; color: var(--green); background: #eaf5ee; }
+.login-lock svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.login-card h1 { margin: 0; text-align: center; font-size: 20px; letter-spacing: -.03em; }
+.login-description { color: #849089; font-size: 11px; text-align: center; margin: 7px 0 23px; }
+.login-label { display: block; margin-bottom: 7px; color: #53635b; font-size: 10px; font-weight: 700; }
+.login-card input { width: 100%; height: 42px; border: 1px solid #dce4df; border-radius: 7px; padding: 0 11px; color: var(--ink); background: white; font: inherit; font-size: 12px; }
+.login-card input::placeholder { color: #adb7b1; }
+.login-card input:disabled { background: #f7f9f7; }
+.login-error, .login-setup-error { color: #9c4540; background: #fff2f0; border: 1px solid #f5dbd7; border-radius: 7px; padding: 9px 10px; font-size: 10px; margin: 9px 0 0; }
+.login-submit { width: 100%; height: 41px; margin-top: 15px; }
+.login-submit .spinner { margin-right: 5px; }
+.login-footnote { margin: 16px 0 0; text-align: center; font-size: 9px; color: #9aa49e; }
+
 @media (max-width: 1023px) {
   .app-shell { width: min(100% - 42px, 900px); }
   .visualization-grid { grid-template-columns: 1fr; }
@@ -234,6 +252,7 @@ button:focus-visible, select:focus-visible, a:focus-visible, input:focus-visible
 }
 
 @media (max-width: 767px) {
+  .login-card { padding: 27px 22px 22px; }
   .app-shell { width: calc(100% - 28px); padding-top: 22px; }
   .mobile-notice { display: block; position: sticky; top: 0; z-index: 5; margin: -22px -14px 14px; padding: 8px 12px; text-align: center; color: #71591e; background: #fff6dd; border-bottom: 1px solid #f0e2b9; font-size: 10px; }
   .topbar { height: auto; padding: 11px 0; }

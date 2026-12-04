@@ -967,6 +967,8 @@ cross-analysis-tool/
 
 ### 起動
 
+まず `.env.example` を `.env.local` にコピーし、`APP_PASSWORD` を任意のパスワードに変更してください。`.env.local` はGit管理対象外です。環境変数の変更後は開発サーバーを再起動します。
+
 ```bash
 npm install
 npm run dev
@@ -984,3 +986,7 @@ npm run dev
 - `/api/health` による稼働確認
 
 フィルター、エラー報告API、仮想スクロールなどは初期版には含めていません。エラー報告機能は既定で無効です。サンプルは画面上部の「サンプルCSV」から取得できます。
+
+### パスワード認証
+
+`APP_PASSWORD` はサーバー側だけで参照します。ログイン成功時はHttpOnly・SameSite Cookieを発行し、ブラウザーのセッション中だけログイン状態を保持します。設定がない場合はアプリを表示せず、ログイン画面に設定案内を表示します。
